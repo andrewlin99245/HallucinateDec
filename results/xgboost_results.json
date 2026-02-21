@@ -1,0 +1,90 @@
+{
+  "xgboost_params": {
+    "max_depth": 6,
+    "learning_rate": 0.1,
+    "n_estimators": 200,
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "random_state": 42,
+    "use_label_encoder": false
+  },
+  "feature_selection": {
+    "n_features_original": 192,
+    "n_features_selected": 30,
+    "selected_feature_names": [
+      "L21_log||B3||",
+      "L17_log||B2||",
+      "L17_log||B1||",
+      "L26_log||B2||",
+      "L23_log||B2||",
+      "L28_log||B3||",
+      "L29_log||B2||",
+      "L23_log||B1||",
+      "L7_log||B3||",
+      "L25_log||B2||",
+      "L1_log||B2||",
+      "L22_log||B1||",
+      "L8_log||B3||",
+      "L0_log||B2||",
+      "L23_log||B3||",
+      "L5_log||B3||",
+      "L5_log||B2||",
+      "L6_log||B1||",
+      "L10_log||B1||",
+      "L22_log||B2||",
+      "L27_log||B2||",
+      "L24_log||B2||",
+      "L28_log||B2||",
+      "L21_log||B2||",
+      "L9_cos(B2,B3)",
+      "L7_cos(B1,B3)",
+      "L6_cos(B2,B3)",
+      "L10_cos(B1,B2)",
+      "L3_cos(B2,B3)",
+      "L10_log||B3||"
+    ]
+  },
+  "train_test_split": {
+    "test_size": 0.2,
+    "n_train": 2296,
+    "n_test": 575
+  },
+  "cross_validation": {
+    "n_folds": 5,
+    "cv_scores": [
+      0.5930434782608696,
+      0.6149825783972126,
+      0.6097560975609756,
+      0.6445993031358885,
+      0.6184668989547039
+    ],
+    "cv_mean": 0.61616967126193,
+    "cv_std": 0.016678639892812482
+  },
+  "classification_results": {
+    "train_accuracy": 0.9986933797909407,
+    "test_accuracy": 0.5965217391304348,
+    "train_auc": 0.9999945987654321,
+    "test_auc": 0.6286336136933747,
+    "confusion_matrix": [
+      [
+        123,
+        128
+      ],
+      [
+        104,
+        220
+      ]
+    ]
+  },
+  "test_set_flipping_results": {
+    "original_accuracy": 0.5808695652173913,
+    "flipped_accuracy": 0.52,
+    "improvement": -0.060869565217391286,
+    "flip_count": 227,
+    "flip_helped": 96,
+    "flip_hurt": 131
+  }
+}

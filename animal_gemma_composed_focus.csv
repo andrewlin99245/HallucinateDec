@@ -1,0 +1,4 @@
+trial_index,clip_index,label,filename,clip_token_start,clip_token_len,window_start,window_end,overlap_pct,mean_gain
+0,0,frog,frog20.wav,0,55,133,188,0.0,1.108339810756073
+0,1,French,fr_test_0_common_voice_fr_17763510.wav,66,56,32,88,39.285714285714285,1.0483178432222056
+0,2,rooster,rooster21.wav,133,55,133,188,100.0,1.110331581176514

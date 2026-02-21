@@ -1,0 +1,102 @@
+{
+  "summary": {
+    "num_trials": 1,
+    "vsv_lambda": 0.05,
+    "vsv_beta": 0.0,
+    "vp_prompt_template": "Focus on the sound of {label}.",
+    "overall_mean_overlap_pct": 46.42857142857142,
+    "overall_std_overlap_pct": 41.136077483740465,
+    "per_trial_mean_overlap_pct": 46.42857142857142,
+    "per_trial_std_overlap_pct": 0.0,
+    "total_clip_queries": 3
+  },
+  "records": [
+    {
+      "trial_index": 0,
+      "filenames": [
+        "frog20.wav",
+        "fr_test_0_common_voice_fr_17763510.wav",
+        "rooster21.wav"
+      ],
+      "labels": [
+        "frog",
+        "French",
+        "rooster"
+      ],
+      "clip_sample_lengths": [
+        80000,
+        80640,
+        80000
+      ],
+      "mean_overlap_pct": 46.42857142857142,
+      "clip_results": [
+        {
+          "clip_index": 0,
+          "label": "frog",
+          "vp_prompt": "Focus on the frog.",
+          "clip_token_start": 0,
+          "clip_token_len": 55,
+          "window_start": 133,
+          "window_end": 188,
+          "window_size": 55,
+          "total_audio_tokens": 188,
+          "mean_gain": 1.108339810756073,
+          "overlap": {
+            "overlap_tokens": 0,
+            "target_token_count": 55,
+            "window_token_count": 55,
+            "target_start_index": 0,
+            "window_start_index": 133,
+            "window_end_index": 188,
+            "overlap_pct": 0.0
+          },
+          "overlap_pct": 0.0
+        },
+        {
+          "clip_index": 1,
+          "label": "French",
+          "vp_prompt": "Focus on the French speaking.",
+          "clip_token_start": 66,
+          "clip_token_len": 56,
+          "window_start": 32,
+          "window_end": 88,
+          "window_size": 56,
+          "total_audio_tokens": 188,
+          "mean_gain": 1.0483178432222056,
+          "overlap": {
+            "overlap_tokens": 22,
+            "target_token_count": 56,
+            "window_token_count": 56,
+            "target_start_index": 66,
+            "window_start_index": 32,
+            "window_end_index": 88,
+            "overlap_pct": 39.285714285714285
+          },
+          "overlap_pct": 39.285714285714285
+        },
+        {
+          "clip_index": 2,
+          "label": "rooster",
+          "vp_prompt": "Focus on the rooster.",
+          "clip_token_start": 133,
+          "clip_token_len": 55,
+          "window_start": 133,
+          "window_end": 188,
+          "window_size": 55,
+          "total_audio_tokens": 188,
+          "mean_gain": 1.110331581176514,
+          "overlap": {
+            "overlap_tokens": 55,
+            "target_token_count": 55,
+            "window_token_count": 55,
+            "target_start_index": 133,
+            "window_start_index": 133,
+            "window_end_index": 188,
+            "overlap_pct": 100.0
+          },
+          "overlap_pct": 100.0
+        }
+      ]
+    }
+  ]
+}

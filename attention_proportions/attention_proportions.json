@@ -1,0 +1,322 @@
+{
+  "layer_0": {
+    "audio_to_audio": 0.0036678314208984375,
+    "audio_to_text": 0.0012054443359375,
+    "text_to_audio": 0.0005517005920410156,
+    "text_to_text": 0.0124969482421875,
+    "proportion_to_audio": 0.7484326018808778,
+    "proportion_to_text": 0.25156739811912227,
+    "num_audio_tokens": 250,
+    "num_text_tokens": 69
+  },
+  "layer_1": {
+    "audio_to_audio": 0.0029239654541015625,
+    "audio_to_text": 0.0038967132568359375,
+    "text_to_audio": 0.0012578964233398438,
+    "text_to_text": 0.0099334716796875,
+    "proportion_to_audio": 0.6410658307210031,
+    "proportion_to_text": 0.35893416927899685,
+    "num_audio_tokens": 250,
+    "num_text_tokens": 69
+  },
+  "layer_2": {
+    "audio_to_audio": 0.0026645660400390625,
+    "audio_to_text": 0.0048370361328125,
+    "text_to_audio": 0.001003265380859375,
+    "text_to_text": 0.01085662841796875,
+    "proportion_to_audio": 0.57641065830721,
+    "proportion_to_text": 0.42358934169278994,
+    "num_audio_tokens": 250,
+    "num_text_tokens": 69
+  },
+  "layer_3": {
+    "audio_to_audio": 0.0021648406982421875,
+    "audio_to_text": 0.006649017333984375,
+    "text_to_audio": 0.0012683868408203125,
+    "text_to_text": 0.00989532470703125,
+    "proportion_to_audio": 0.4925548589341693,
+    "proportion_to_text": 0.5074451410658307,
+    "num_audio_tokens": 250,
+    "num_text_tokens": 69
+  },
+  "layer_4": {
+    "audio_to_audio": 0.002040863037109375,
+    "audio_to_text": 0.007099151611328125,
+    "text_to_audio": 0.0012407302856445312,
+    "text_to_text": 0.01000213623046875,
+    "proportion_to_audio": 0.4669016842929886,
+    "proportion_to_text": 0.5330983157070114,
+    "num_audio_tokens": 250,
+    "num_text_tokens": 69
+  },
+  "layer_5": {
+    "audio_to_audio": 0.002017974853515625,
+    "audio_to_text": 0.00717926025390625,
+    "text_to_audio": 0.0012063980102539062,
+    "text_to_text": 0.01012420654296875,
+    "proportion_to_audio": 0.4606036848294786,
+    "proportion_to_text": 0.5393963151705213,
+    "num_audio_tokens": 250,
+    "num_text_tokens": 69
+  },
+  "layer_6": {
+    "audio_to_audio": 0.0019245147705078125,
+    "audio_to_text": 0.007518768310546875,
+    "text_to_audio": 0.001064300537109375,
+    "text_to_text": 0.0106353759765625,
+    "proportion_to_audio": 0.43456112852664575,
+    "proportion_to_text": 0.5654388714733543,
+    "num_audio_tokens": 250,
+    "num_text_tokens": 69
+  },
+  "layer_7": {
+    "audio_to_audio": 0.00194549560546875,
+    "audio_to_text": 0.0074462890625,
+    "text_to_audio": 0.0010128021240234375,
+    "text_to_text": 0.0108184814453125,
+    "proportion_to_audio": 0.43573667711598746,
+    "proportion_to_text": 0.5642633228840125,
+    "num_audio_tokens": 250,
+    "num_text_tokens": 69
+  },
+  "layer_8": {
+    "audio_to_audio": 0.0019989013671875,
+    "audio_to_text": 0.0072479248046875,
+    "text_to_audio": 0.0009183883666992188,
+    "text_to_text": 0.01116180419921875,
+    "proportion_to_audio": 0.44122257053291536,
+    "proportion_to_text": 0.5587774294670846,
+    "num_audio_tokens": 250,
+    "num_text_tokens": 69
+  },
+  "layer_9": {
+    "audio_to_audio": 0.00247955322265625,
+    "audio_to_text": 0.0055084228515625,
+    "text_to_audio": 0.0012302398681640625,
+    "text_to_text": 0.010040283203125,
+    "proportion_to_audio": 0.552115987460815,
+    "proportion_to_text": 0.447884012539185,
+    "num_audio_tokens": 250,
+    "num_text_tokens": 69
+  },
+  "layer_10": {
+    "audio_to_audio": 0.002651214599609375,
+    "audio_to_text": 0.004886627197265625,
+    "text_to_audio": 0.0014133453369140625,
+    "text_to_text": 0.009368896484375,
+    "proportion_to_audio": 0.5960031347962382,
+    "proportion_to_text": 0.40399686520376177,
+    "num_audio_tokens": 250,
+    "num_text_tokens": 69
+  },
+  "layer_11": {
+    "audio_to_audio": 0.002716064453125,
+    "audio_to_text": 0.004650115966796875,
+    "text_to_audio": 0.0014104843139648438,
+    "text_to_text": 0.0093841552734375,
+    "proportion_to_audio": 0.6085423197492164,
+    "proportion_to_text": 0.3914576802507837,
+    "num_audio_tokens": 250,
+    "num_text_tokens": 69
+  },
+  "layer_12": {
+    "audio_to_audio": 0.0026073455810546875,
+    "audio_to_text": 0.005046844482421875,
+    "text_to_audio": 0.0013456344604492188,
+    "text_to_text": 0.00962066650390625,
+    "proportion_to_audio": 0.5834639498432602,
+    "proportion_to_text": 0.41653605015673983,
+    "num_audio_tokens": 250,
+    "num_text_tokens": 69
+  },
+  "layer_13": {
+    "audio_to_audio": 0.0026950836181640625,
+    "audio_to_text": 0.004730224609375,
+    "text_to_audio": 0.00130462646484375,
+    "text_to_text": 0.009765625,
+    "proportion_to_audio": 0.5985115550332941,
+    "proportion_to_text": 0.4014884449667058,
+    "num_audio_tokens": 250,
+    "num_text_tokens": 69
+  },
+  "layer_14": {
+    "audio_to_audio": 0.0026798248291015625,
+    "audio_to_text": 0.004779815673828125,
+    "text_to_audio": 0.0013952255249023438,
+    "text_to_text": 0.00943756103515625,
+    "proportion_to_audio": 0.600705329153605,
+    "proportion_to_text": 0.399294670846395,
+    "num_audio_tokens": 250,
+    "num_text_tokens": 69
+  },
+  "layer_15": {
+    "audio_to_audio": 0.00269317626953125,
+    "audio_to_text": 0.00473785400390625,
+    "text_to_audio": 0.001346588134765625,
+    "text_to_text": 0.009613037109375,
+    "proportion_to_audio": 0.6003134796238244,
+    "proportion_to_text": 0.3996865203761755,
+    "num_audio_tokens": 250,
+    "num_text_tokens": 69
+  },
+  "layer_16": {
+    "audio_to_audio": 0.002696990966796875,
+    "audio_to_text": 0.00472259521484375,
+    "text_to_audio": 0.0013780593872070312,
+    "text_to_text": 0.00949859619140625,
+    "proportion_to_audio": 0.6029382957884427,
+    "proportion_to_text": 0.3970617042115573,
+    "num_audio_tokens": 250,
+    "num_text_tokens": 69
+  },
+  "layer_17": {
+    "audio_to_audio": 0.0026836395263671875,
+    "audio_to_text": 0.00476837158203125,
+    "text_to_audio": 0.0014019012451171875,
+    "text_to_text": 0.0094146728515625,
+    "proportion_to_audio": 0.6016068979031942,
+    "proportion_to_text": 0.3983931020968058,
+    "num_audio_tokens": 250,
+    "num_text_tokens": 69
+  },
+  "layer_18": {
+    "audio_to_audio": 0.002681732177734375,
+    "audio_to_text": 0.004779815673828125,
+    "text_to_audio": 0.0014142990112304688,
+    "text_to_text": 0.009368896484375,
+    "proportion_to_audio": 0.6017629774730656,
+    "proportion_to_text": 0.3982370225269344,
+    "num_audio_tokens": 250,
+    "num_text_tokens": 69
+  },
+  "layer_19": {
+    "audio_to_audio": 0.0026111602783203125,
+    "audio_to_text": 0.005031585693359375,
+    "text_to_audio": 0.0014123916625976562,
+    "text_to_text": 0.00937652587890625,
+    "proportion_to_audio": 0.5880047040376323,
+    "proportion_to_text": 0.4119952959623677,
+    "num_audio_tokens": 250,
+    "num_text_tokens": 69
+  },
+  "layer_20": {
+    "audio_to_audio": 0.0026378631591796875,
+    "audio_to_text": 0.00493621826171875,
+    "text_to_audio": 0.0015001296997070312,
+    "text_to_text": 0.00905609130859375,
+    "proportion_to_audio": 0.5979623824451411,
+    "proportion_to_text": 0.40203761755485895,
+    "num_audio_tokens": 250,
+    "num_text_tokens": 69
+  },
+  "layer_21": {
+    "audio_to_audio": 0.0026092529296875,
+    "audio_to_text": 0.005039215087890625,
+    "text_to_audio": 0.0014410018920898438,
+    "text_to_text": 0.00926971435546875,
+    "proportion_to_audio": 0.5893416927899686,
+    "proportion_to_text": 0.4106583072100313,
+    "num_audio_tokens": 250,
+    "num_text_tokens": 69
+  },
+  "layer_22": {
+    "audio_to_audio": 0.00262451171875,
+    "audio_to_text": 0.004985809326171875,
+    "text_to_audio": 0.001537322998046875,
+    "text_to_text": 0.0089263916015625,
+    "proportion_to_audio": 0.5971786833855799,
+    "proportion_to_text": 0.40282131661442006,
+    "num_audio_tokens": 250,
+    "num_text_tokens": 69
+  },
+  "layer_23": {
+    "audio_to_audio": 0.0026149749755859375,
+    "audio_to_text": 0.0050201416015625,
+    "text_to_audio": 0.0014972686767578125,
+    "text_to_text": 0.00907135009765625,
+    "proportion_to_audio": 0.5932601880877743,
+    "proportion_to_text": 0.4067398119122257,
+    "num_audio_tokens": 250,
+    "num_text_tokens": 69
+  },
+  "layer_24": {
+    "audio_to_audio": 0.0025959014892578125,
+    "audio_to_text": 0.00508880615234375,
+    "text_to_audio": 0.001430511474609375,
+    "text_to_text": 0.009307861328125,
+    "proportion_to_audio": 0.5858150470219435,
+    "proportion_to_text": 0.4141849529780564,
+    "num_audio_tokens": 250,
+    "num_text_tokens": 69
+  },
+  "layer_25": {
+    "audio_to_audio": 0.0025653839111328125,
+    "audio_to_text": 0.005199432373046875,
+    "text_to_audio": 0.0013885498046875,
+    "text_to_text": 0.00946044921875,
+    "proportion_to_audio": 0.5775862068965517,
+    "proportion_to_text": 0.4224137931034483,
+    "num_audio_tokens": 250,
+    "num_text_tokens": 69
+  },
+  "layer_26": {
+    "audio_to_audio": 0.0026683807373046875,
+    "audio_to_text": 0.004825592041015625,
+    "text_to_audio": 0.0014352798461914062,
+    "text_to_text": 0.0092926025390625,
+    "proportion_to_audio": 0.6003134796238244,
+    "proportion_to_text": 0.3996865203761755,
+    "num_audio_tokens": 250,
+    "num_text_tokens": 69
+  },
+  "layer_27": {
+    "audio_to_audio": 0.0025463104248046875,
+    "audio_to_text": 0.005268096923828125,
+    "text_to_audio": 0.0014200210571289062,
+    "text_to_text": 0.00934600830078125,
+    "proportion_to_audio": 0.575626959247649,
+    "proportion_to_text": 0.4243730407523511,
+    "num_audio_tokens": 250,
+    "num_text_tokens": 69
+  },
+  "layer_28": {
+    "audio_to_audio": 0.002544403076171875,
+    "audio_to_text": 0.005275726318359375,
+    "text_to_audio": 0.0013828277587890625,
+    "text_to_text": 0.00948333740234375,
+    "proportion_to_audio": 0.5732758620689655,
+    "proportion_to_text": 0.4267241379310345,
+    "num_audio_tokens": 250,
+    "num_text_tokens": 69
+  },
+  "layer_29": {
+    "audio_to_audio": 0.002532958984375,
+    "audio_to_text": 0.005313873291015625,
+    "text_to_audio": 0.0012273788452148438,
+    "text_to_text": 0.01004791259765625,
+    "proportion_to_audio": 0.5626959247648903,
+    "proportion_to_text": 0.4373040752351097,
+    "num_audio_tokens": 250,
+    "num_text_tokens": 69
+  },
+  "layer_30": {
+    "audio_to_audio": 0.00258636474609375,
+    "audio_to_text": 0.005123138427734375,
+    "text_to_audio": 0.0010204315185546875,
+    "text_to_text": 0.01079559326171875,
+    "proportion_to_audio": 0.5619122257053292,
+    "proportion_to_text": 0.43808777429467083,
+    "num_audio_tokens": 250,
+    "num_text_tokens": 69
+  },
+  "layer_31": {
+    "audio_to_audio": 0.002956390380859375,
+    "audio_to_text": 0.0037822723388671875,
+    "text_to_audio": 0.0009527206420898438,
+    "text_to_text": 0.01103973388671875,
+    "proportion_to_audio": 0.6307541625857003,
+    "proportion_to_text": 0.3692458374142997,
+    "num_audio_tokens": 250,
+    "num_text_tokens": 69
+  }
+}

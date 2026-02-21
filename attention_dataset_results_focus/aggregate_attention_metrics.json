@@ -1,0 +1,324 @@
+{
+  "none": {
+    "layer_0": {
+      "proportion_to_audio_mean": 0.7177483013628421,
+      "proportion_to_audio_std": 0.11241864882199701,
+      "proportion_to_text_mean": 0.282251698637158,
+      "proportion_to_text_std": 0.11241864882199701,
+      "audio_to_audio_mean": 0.003683688163757324,
+      "audio_to_text_mean": 0.0007665927410125732,
+      "text_to_audio_mean": 0.0004730358123779297,
+      "text_to_text_mean": 0.008816585540771485
+    },
+    "layer_1": {
+      "proportion_to_audio_mean": 0.623932399921232,
+      "proportion_to_audio_std": 0.10498991246853401,
+      "proportion_to_text_mean": 0.376067600078768,
+      "proportion_to_text_std": 0.10498991246853401,
+      "audio_to_audio_mean": 0.0027702713012695314,
+      "audio_to_text_mean": 0.0027514433860778807,
+      "text_to_audio_mean": 0.0011594295501708984,
+      "text_to_text_mean": 0.0071475677490234375
+    },
+    "layer_2": {
+      "proportion_to_audio_mean": 0.5563940613815316,
+      "proportion_to_audio_std": 0.11795476555389954,
+      "proportion_to_text_mean": 0.44360593861846837,
+      "proportion_to_text_std": 0.11795476555389954,
+      "audio_to_audio_mean": 0.0024537439346313476,
+      "audio_to_text_mean": 0.0034372854232788087,
+      "text_to_audio_mean": 0.0008410124778747559,
+      "text_to_text_mean": 0.007923831939697265
+    },
+    "layer_3": {
+      "proportion_to_audio_mean": 0.5340359495111558,
+      "proportion_to_audio_std": 0.14758239645891313,
+      "proportion_to_text_mean": 0.46596405048884404,
+      "proportion_to_text_std": 0.14758239645891313,
+      "audio_to_audio_mean": 0.0021030349731445313,
+      "audio_to_text_mean": 0.004179538726806641,
+      "text_to_audio_mean": 0.001222239851951599,
+      "text_to_text_mean": 0.006669143676757813
+    },
+    "layer_4": {
+      "proportion_to_audio_mean": 0.5209471859271083,
+      "proportion_to_audio_std": 0.15343956774988488,
+      "proportion_to_text_mean": 0.47905281407289174,
+      "proportion_to_text_std": 0.1534395677498849,
+      "audio_to_audio_mean": 0.002018698215484619,
+      "audio_to_text_mean": 0.004364493370056152,
+      "text_to_audio_mean": 0.0012143062353134155,
+      "text_to_text_mean": 0.006686929702758789
+    },
+    "layer_5": {
+      "proportion_to_audio_mean": 0.514686030029701,
+      "proportion_to_audio_std": 0.15325506873794298,
+      "proportion_to_text_mean": 0.485313969970299,
+      "proportion_to_text_std": 0.15325506873794298,
+      "audio_to_audio_mean": 0.0019992122650146485,
+      "audio_to_text_mean": 0.004426375389099121,
+      "text_to_audio_mean": 0.001191251277923584,
+      "text_to_text_mean": 0.006739316940307617
+    },
+    "layer_6": {
+      "proportion_to_audio_mean": 0.501359604186937,
+      "proportion_to_audio_std": 0.1484744035022886,
+      "proportion_to_text_mean": 0.4986403958130629,
+      "proportion_to_text_std": 0.1484744035022886,
+      "audio_to_audio_mean": 0.001994715690612793,
+      "audio_to_text_mean": 0.004496783256530762,
+      "text_to_audio_mean": 0.0010864976048469543,
+      "text_to_text_mean": 0.007023784637451172
+    },
+    "layer_7": {
+      "proportion_to_audio_mean": 0.4999065873243435,
+      "proportion_to_audio_std": 0.1418616371922146,
+      "proportion_to_text_mean": 0.5000934126756565,
+      "proportion_to_text_std": 0.1418616371922146,
+      "audio_to_audio_mean": 0.0020316553115844725,
+      "audio_to_text_mean": 0.0044497671127319335,
+      "text_to_audio_mean": 0.001029322862625122,
+      "text_to_text_mean": 0.007191364288330078
+    },
+    "layer_8": {
+      "proportion_to_audio_mean": 0.49148777385922277,
+      "proportion_to_audio_std": 0.13264616783662275,
+      "proportion_to_text_mean": 0.5085122261407773,
+      "proportion_to_text_std": 0.13264616783662275,
+      "audio_to_audio_mean": 0.0020591320991516114,
+      "audio_to_text_mean": 0.004433971405029297,
+      "text_to_audio_mean": 0.0009103876352310181,
+      "text_to_text_mean": 0.007539161682128906
+    },
+    "layer_9": {
+      "proportion_to_audio_mean": 0.5120517086107066,
+      "proportion_to_audio_std": 0.09753293350666047,
+      "proportion_to_text_mean": 0.48794829138929346,
+      "proportion_to_text_std": 0.09753293350666047,
+      "audio_to_audio_mean": 0.0021981291770935057,
+      "audio_to_text_mean": 0.0042138023376464846,
+      "text_to_audio_mean": 0.0010300624370574952,
+      "text_to_text_mean": 0.007248592376708984
+    },
+    "layer_10": {
+      "proportion_to_audio_mean": 0.551963770410146,
+      "proportion_to_audio_std": 0.10476492161644113,
+      "proportion_to_text_mean": 0.44803622958985406,
+      "proportion_to_text_std": 0.10476492161644113,
+      "audio_to_audio_mean": 0.0023100199699401854,
+      "audio_to_text_mean": 0.0038596277236938475,
+      "text_to_audio_mean": 0.0012161295413970947,
+      "text_to_text_mean": 0.006733322143554687
+    },
+    "layer_11": {
+      "proportion_to_audio_mean": 0.5555356784928872,
+      "proportion_to_audio_std": 0.10391297877854026,
+      "proportion_to_text_mean": 0.44446432150711274,
+      "proportion_to_text_std": 0.10391297877854025,
+      "audio_to_audio_mean": 0.0023412489891052246,
+      "audio_to_text_mean": 0.003785149574279785,
+      "text_to_audio_mean": 0.0011948847770690918,
+      "text_to_text_mean": 0.006806312561035156
+    },
+    "layer_12": {
+      "proportion_to_audio_mean": 0.530635800225915,
+      "proportion_to_audio_std": 0.10674315592503031,
+      "proportion_to_text_mean": 0.4693641997740849,
+      "proportion_to_text_std": 0.1067431559250303,
+      "audio_to_audio_mean": 0.0021998438835144044,
+      "audio_to_text_mean": 0.004100430488586426,
+      "text_to_audio_mean": 0.0011539475917816161,
+      "text_to_text_mean": 0.006905467987060547
+    },
+    "layer_13": {
+      "proportion_to_audio_mean": 0.5521380321604429,
+      "proportion_to_audio_std": 0.10818410706171883,
+      "proportion_to_text_mean": 0.4478619678395572,
+      "proportion_to_text_std": 0.10818410706171884,
+      "audio_to_audio_mean": 0.0023344669342041015,
+      "audio_to_text_mean": 0.0037616920471191407,
+      "text_to_audio_mean": 0.001110107183456421,
+      "text_to_text_mean": 0.007046096801757813
+    },
+    "layer_14": {
+      "proportion_to_audio_mean": 0.5458156332569064,
+      "proportion_to_audio_std": 0.11171669703793603,
+      "proportion_to_text_mean": 0.4541843667430936,
+      "proportion_to_text_std": 0.11171669703793605,
+      "audio_to_audio_mean": 0.0022398061752319336,
+      "audio_to_text_mean": 0.0039391107559204105,
+      "text_to_audio_mean": 0.0011914310455322266,
+      "text_to_text_mean": 0.0068285751342773435
+    },
+    "layer_15": {
+      "proportion_to_audio_mean": 0.5479194671434184,
+      "proportion_to_audio_std": 0.10653121553521873,
+      "proportion_to_text_mean": 0.4520805328565815,
+      "proportion_to_text_std": 0.10653121553521873,
+      "audio_to_audio_mean": 0.0023023138046264647,
+      "audio_to_text_mean": 0.0038477134704589843,
+      "text_to_audio_mean": 0.0011408956050872803,
+      "text_to_text_mean": 0.006967124938964844
+    },
+    "layer_16": {
+      "proportion_to_audio_mean": 0.5501873780063852,
+      "proportion_to_audio_std": 0.11100996925185673,
+      "proportion_to_text_mean": 0.4498126219936148,
+      "proportion_to_text_std": 0.11100996925185673,
+      "audio_to_audio_mean": 0.00229034423828125,
+      "audio_to_text_mean": 0.0038313703536987306,
+      "text_to_audio_mean": 0.0011428565979003907,
+      "text_to_text_mean": 0.006967000961303711
+    },
+    "layer_17": {
+      "proportion_to_audio_mean": 0.552806333218048,
+      "proportion_to_audio_std": 0.10646540587027836,
+      "proportion_to_text_mean": 0.447193666781952,
+      "proportion_to_text_std": 0.10646540587027836,
+      "audio_to_audio_mean": 0.00230849027633667,
+      "audio_to_text_mean": 0.0038375244140625,
+      "text_to_audio_mean": 0.00119970703125,
+      "text_to_text_mean": 0.006787893295288086
+    },
+    "layer_18": {
+      "proportion_to_audio_mean": 0.5490717658927908,
+      "proportion_to_audio_std": 0.11235820297833228,
+      "proportion_to_text_mean": 0.4509282341072091,
+      "proportion_to_text_std": 0.11235820297833227,
+      "audio_to_audio_mean": 0.0022631430625915526,
+      "audio_to_text_mean": 0.0038919410705566407,
+      "text_to_audio_mean": 0.0011875252723693847,
+      "text_to_text_mean": 0.006823448181152344
+    },
+    "layer_19": {
+      "proportion_to_audio_mean": 0.5387543408438773,
+      "proportion_to_audio_std": 0.10932914042742195,
+      "proportion_to_text_mean": 0.4612456591561227,
+      "proportion_to_text_std": 0.10932914042742195,
+      "audio_to_audio_mean": 0.0021942343711853027,
+      "audio_to_text_mean": 0.004080591201782227,
+      "text_to_audio_mean": 0.0012419564723968506,
+      "text_to_text_mean": 0.006680372238159179
+    },
+    "layer_20": {
+      "proportion_to_audio_mean": 0.5495461248023558,
+      "proportion_to_audio_std": 0.10937582913482818,
+      "proportion_to_text_mean": 0.45045387519764424,
+      "proportion_to_text_std": 0.10937582913482818,
+      "audio_to_audio_mean": 0.0022303380966186524,
+      "audio_to_text_mean": 0.004003946304321289,
+      "text_to_audio_mean": 0.0013224766254425048,
+      "text_to_text_mean": 0.006456014633178711
+    },
+    "layer_21": {
+      "proportion_to_audio_mean": 0.5355453021387878,
+      "proportion_to_audio_std": 0.11085726775225031,
+      "proportion_to_text_mean": 0.46445469786121224,
+      "proportion_to_text_std": 0.11085726775225031,
+      "audio_to_audio_mean": 0.0021803274154663086,
+      "audio_to_text_mean": 0.004113020896911621,
+      "text_to_audio_mean": 0.0012282531261444093,
+      "text_to_text_mean": 0.006711803436279297
+    },
+    "layer_22": {
+      "proportion_to_audio_mean": 0.5478615219279961,
+      "proportion_to_audio_std": 0.11246505068731849,
+      "proportion_to_text_mean": 0.4521384780720038,
+      "proportion_to_text_std": 0.11246505068731849,
+      "audio_to_audio_mean": 0.0021945900917053223,
+      "audio_to_text_mean": 0.004071150779724121,
+      "text_to_audio_mean": 0.001363074779510498,
+      "text_to_text_mean": 0.006341274261474609
+    },
+    "layer_23": {
+      "proportion_to_audio_mean": 0.5418785498386567,
+      "proportion_to_audio_std": 0.11181120110094142,
+      "proportion_to_text_mean": 0.4581214501613433,
+      "proportion_to_text_std": 0.11181120110094141,
+      "audio_to_audio_mean": 0.002200212001800537,
+      "audio_to_text_mean": 0.004060846328735351,
+      "text_to_audio_mean": 0.0012606441974639892,
+      "text_to_text_mean": 0.006611587524414063
+    },
+    "layer_24": {
+      "proportion_to_audio_mean": 0.5454308892923619,
+      "proportion_to_audio_std": 0.11080779817142863,
+      "proportion_to_text_mean": 0.4545691107076381,
+      "proportion_to_text_std": 0.11080779817142863,
+      "audio_to_audio_mean": 0.0022211666107177733,
+      "audio_to_text_mean": 0.004021442413330078,
+      "text_to_audio_mean": 0.0012763292789459229,
+      "text_to_text_mean": 0.0065767173767089845
+    },
+    "layer_25": {
+      "proportion_to_audio_mean": 0.5354334622792221,
+      "proportion_to_audio_std": 0.10981921164216542,
+      "proportion_to_text_mean": 0.46456653772077783,
+      "proportion_to_text_std": 0.10981921164216542,
+      "audio_to_audio_mean": 0.002189549446105957,
+      "audio_to_text_mean": 0.004107042312622071,
+      "text_to_audio_mean": 0.00122275447845459,
+      "text_to_text_mean": 0.006731538772583008
+    },
+    "layer_26": {
+      "proportion_to_audio_mean": 0.5610307325794461,
+      "proportion_to_audio_std": 0.11405065949099565,
+      "proportion_to_text_mean": 0.4389692674205539,
+      "proportion_to_text_std": 0.11405065949099563,
+      "audio_to_audio_mean": 0.002289071559906006,
+      "audio_to_text_mean": 0.003810955047607422,
+      "text_to_audio_mean": 0.0012762715816497803,
+      "text_to_text_mean": 0.006608898162841797
+    },
+    "layer_27": {
+      "proportion_to_audio_mean": 0.5327707803019338,
+      "proportion_to_audio_std": 0.10862541468015617,
+      "proportion_to_text_mean": 0.46722921969806624,
+      "proportion_to_text_std": 0.10862541468015617,
+      "audio_to_audio_mean": 0.0021704692840576172,
+      "audio_to_text_mean": 0.004167576789855957,
+      "text_to_audio_mean": 0.0012518770694732665,
+      "text_to_text_mean": 0.006649555206298828
+    },
+    "layer_28": {
+      "proportion_to_audio_mean": 0.5287701497505863,
+      "proportion_to_audio_std": 0.10923570930054366,
+      "proportion_to_text_mean": 0.47122985024941366,
+      "proportion_to_text_std": 0.10923570930054366,
+      "audio_to_audio_mean": 0.0021806888580322265,
+      "audio_to_text_mean": 0.004134186744689941,
+      "text_to_audio_mean": 0.0011581685543060303,
+      "text_to_text_mean": 0.006913564682006836
+    },
+    "layer_29": {
+      "proportion_to_audio_mean": 0.5181621011774732,
+      "proportion_to_audio_std": 0.10395588412143307,
+      "proportion_to_text_mean": 0.48183789882252676,
+      "proportion_to_text_std": 0.10395588412143307,
+      "audio_to_audio_mean": 0.002188816547393799,
+      "audio_to_text_mean": 0.004161983489990234,
+      "text_to_audio_mean": 0.0010534038543701173,
+      "text_to_text_mean": 0.007241436004638672
+    },
+    "layer_30": {
+      "proportion_to_audio_mean": 0.506570535573453,
+      "proportion_to_audio_std": 0.10175165002518727,
+      "proportion_to_text_mean": 0.493429464426547,
+      "proportion_to_text_std": 0.10175165002518727,
+      "audio_to_audio_mean": 0.0022329516410827636,
+      "audio_to_text_mean": 0.004117385864257812,
+      "text_to_audio_mean": 0.0008486876487731934,
+      "text_to_text_mean": 0.00775689697265625
+    },
+    "layer_31": {
+      "proportion_to_audio_mean": 0.5968085948548771,
+      "proportion_to_audio_std": 0.10496953079783412,
+      "proportion_to_text_mean": 0.40319140514512297,
+      "proportion_to_text_std": 0.10496953079783412,
+      "audio_to_audio_mean": 0.002803614616394043,
+      "audio_to_text_mean": 0.002774153709411621,
+      "text_to_audio_mean": 0.0007747039794921875,
+      "text_to_text_mean": 0.007993671417236328
+    }
+  }
+}

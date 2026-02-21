@@ -1,0 +1,32 @@
+================================================================================
+GEOMETRIC ANALYSIS SUMMARY
+================================================================================
+
+Dataset: 2871 samples (1620 correct, 1251 incorrect)
+Layers analyzed: 32
+
+KEY FINDINGS:
+
+1. Maximum geometric separation occurs at Layer 29
+   Frobenius distance: 1121.2860
+
+2. Intrinsic Dimensionality (Effective Rank):
+   Layer  0: 1.01 / 4.0 (25.2%)
+   Layer  8: 1.01 / 4.0 (25.2%)
+   Layer 16: 1.02 / 4.0 (25.6%)
+   Layer 24: 1.06 / 4.0 (26.5%)
+   Layer 31: 1.04 / 4.0 (25.9%)
+
+3. Basis Vector Interpretation:
+   B1 = a1*V_original + b1*V_silent + c1*V_lowpass + d1*V_highpass
+   B2 = a2*V_original + b2*V_silent + c2*V_lowpass + d2*V_highpass
+   B3 = a3*V_original + b3*V_silent + c3*V_lowpass + d3*V_highpass
+
+   Example (Layer 16):
+   B1 = [+1.964, -1.151, -0.800, -0.013]
+   B2 = [-0.249, +0.146, +0.101, +0.002]
+   B3 = [-1.092, +0.640, +0.445, +0.007]
+
+================================================================================
+All visualizations saved to: results/geometric_analysis
+================================================================================
