@@ -36,9 +36,9 @@ from src.models.steering_vector import obtain_vsv
 from src.layers.llm_layer import add_vsv_layers, remove_vsv_layers, get_layers, _slice_layers_and_vsv, _make_vsv_hook
 
 AUDIO_TOKEN_ID = 151646
-VN_PROMPT = "Focus on the entire audio."
+VN_PROMPT = "Carefully analyze everything in this audio."
 INFERENCE_PROMPT = "Focus on the audio."  # used only for the position-extraction pass
-INFERENCE_TEMPLATE = "Focus on the audio."
+INFERENCE_TEMPLATE = "Carefully analyze everything in this audio."
 GENERIC_VP_PROMPT = "Focus on the entire audio."
 GAP_SAMPLES = 16000  # 1 s gap between clips at 16 kHz
 
@@ -108,22 +108,35 @@ def precompute_col_sums(attn_dict: Dict[str, torch.Tensor], audio_positions: np.
         col_sums[layer_name] = attn_avg[text_positions, :].sum(axis=0)
     return col_sums
 
-def saturation_model(x, A, tau, C):
-    # y = Amplitude * (1 - exp(-x / rate)) + Offset
-    return A * (1 - np.exp(-x / tau)) + C
-from scipy.optimize import curve_fit
+
+def _compute_layer_weights(layer_names: List[str]) -> Dict[str, float]:
+    """Linearly increase weights so max layer gets 2x min layer weight."""
+    if not layer_names:
+        return {}
+    indices = [int(ln.split("_")[1]) for ln in layer_names]
+    min_idx = min(indices)
+    max_idx = max(indices)
+    if max_idx == min_idx:
+        return {ln: 1.0 for ln in layer_names}
+    denom = float(max_idx - min_idx)
+    return {ln: 1.0 + (idx - min_idx) / denom for ln, idx in zip(layer_names, indices)}
+
+
 def find_best_window_sized(audio_positions: np.ndarray, base_cols: Dict[str, np.ndarray],
                            focus_cols: Dict[str, np.ndarray],
                            window_size: int) -> Tuple[int, int, float, Dict[str, float]]:
     """
     Slide a window of a given token size over audio positions and find the one
-    with the maximum mean proportion gain (focus - base) across layers.
+    with the maximum mean proportion ratio (focus / base) across layers.
     """
     if len(audio_positions) == 0 or window_size <= 0:
         return 0, 0, 0.0, {}
 
     window_size = min(window_size, len(audio_positions))
     layer_names = list(base_cols.keys())
+    layer_weights = _compute_layer_weights(layer_names)
+    weights = np.array([layer_weights[ln] for ln in layer_names], dtype=float)
+    weight_total = float(weights.sum())
 
     base_total_audio = {ln: float(cols[audio_positions].sum()) for ln, cols in base_cols.items()}
     focus_total_audio = {ln: float(cols[audio_positions].sum()) for ln, cols in focus_cols.items()}
@@ -131,7 +144,6 @@ def find_best_window_sized(audio_positions: np.ndarray, base_cols: Dict[str, np.
     best_gain = -1e9
     best_start = 0
     best_layer_gain: Dict[str, float] = {}
-    gain_list = []
     for start in range(0, len(audio_positions) - window_size + 1):
         end = start + window_size
         window_idx = audio_positions[start:end]
@@ -154,27 +166,15 @@ def find_best_window_sized(audio_positions: np.ndarray, base_cols: Dict[str, np.
         if not base_props:
             continue
 
-        gain = float(np.mean(np.array(focus_props) / (np.array(base_props) + 1e-9)))
-        gain_list.append(gain)
-        #print(gain,end=" ")
+        ratios = np.array(focus_props) / (np.array(base_props) + 1e-9)
+        gain = float(np.sum(ratios * weights) / weight_total) if weight_total > 0 else float(np.mean(ratios))
         if gain > best_gain:
             best_gain = gain
             best_start = start
             best_layer_gain = layer_gain
-    #y = np.array(gain_list)
-    #print(gain_list)
-    #x = np.arange(len(y))
-    #popt, _ = curve_fit(saturation_model, x, y, 
-    #                       p0=[0.01, len(x)/4, np.min(y)],
-    #                       maxfev=5000)
-    #trend = saturation_model(x, *popt)
-    #detrended_signal = y - trend
-    
-    # 4. Find the window with the max DETRENDED value
-    # We look for the peak of the corrected signal
-    #best_start = np.argmax(detrended_signal)
+
     best_end = best_start + window_size
-    print(best_start/len(audio_positions),best_end/len(audio_positions))
+    print(best_start / len(audio_positions), best_end / len(audio_positions))
     if best_gain == -1e9:
         best_gain = 0.0
     return best_start, best_end, best_gain, best_layer_gain
@@ -189,6 +189,9 @@ def find_best_window_sized_debug(audio_positions: np.ndarray, base_cols: Dict[st
 
     window_size = min(window_size, len(audio_positions))
     layer_names = list(base_cols.keys())
+    layer_weights = _compute_layer_weights(layer_names)
+    weights = np.array([layer_weights[ln] for ln in layer_names], dtype=float)
+    weight_total = float(weights.sum())
 
     base_total_audio = {ln: float(cols[audio_positions].sum()) for ln, cols in base_cols.items()}
     focus_total_audio = {ln: float(cols[audio_positions].sum()) for ln, cols in focus_cols.items()}
@@ -219,9 +222,9 @@ def find_best_window_sized_debug(audio_positions: np.ndarray, base_cols: Dict[st
         if not base_props:
             continue
 
-        gain = float(np.mean(np.array(focus_props) / (np.array(base_props) + 1e-9)))
+        ratios = np.array(focus_props) / (np.array(base_props) + 1e-9)
+        gain = float(np.sum(ratios * weights) / weight_total) if weight_total > 0 else float(np.mean(ratios))
         gains_by_position.append(gain)
-        #print(gain)
         if gain > best_gain:
             best_gain = gain
             best_start = start
@@ -443,9 +446,9 @@ def analyze_composed_audio(audio_path: str, composed_audio: np.ndarray,
     # ── Per-label loop ─────────────────────────────────────────────────────────
     for i, (label, domain) in enumerate(zip(labels, domains)):
         if domain == "language":
-            vp_prompt = f"Focus on the {label} speaking."
+            vp_prompt = f"Which part of the audio has {label} speaking?"
         else:
-            vp_prompt = f"Focus on the {label}."
+            vp_prompt = f"Which part of the audio has sound of {label}?"
         inference_prompt = INFERENCE_TEMPLATE
         print(vp_prompt)
 
@@ -454,7 +457,7 @@ def analyze_composed_audio(audio_path: str, composed_audio: np.ndarray,
             audio_path, inference_prompt, composed_audio,
             apply_vsv=False, vsv=None, vsv_lambda=vsv_lambda, vsv_beta=vsv_beta
         )
-        attn_base = {k: v for k, v in attn_base.items() if 0 <= int(k.split("_")[1]) <= 31}
+        attn_base = {k: v for k, v in attn_base.items() if 16 <= int(k.split("_")[1]) <= 31}
         base_cols = precompute_col_sums(attn_base, audio_positions)
 
         # Label-specific VSV and steered pass with same inference prompt → focus_label_cols
@@ -463,7 +466,7 @@ def analyze_composed_audio(audio_path: str, composed_audio: np.ndarray,
             audio_path, inference_prompt, composed_audio,
             apply_vsv=True, vsv=vsv_label, vsv_lambda=vsv_lambda, vsv_beta=vsv_beta
         )
-        attn_focus_label = {k: v for k, v in attn_focus_label.items() if 0 <= int(k.split("_")[1]) <= 31}
+        attn_focus_label = {k: v for k, v in attn_focus_label.items() if 16 <= int(k.split("_")[1]) <= 31}
         focus_label_cols = precompute_col_sums(attn_focus_label, audio_positions)
 
         clip_start, clip_token_len = clip_boundaries[i]
@@ -794,7 +797,7 @@ if __name__ == "__main__":
     parser.add_argument("--output_csv", type=str,
                         default="animal_composed_focus.csv",
                         help="Output path for compact CSV results")
-    parser.add_argument("--vsv_lambda", type=float, default=0.02,
+    parser.add_argument("--vsv_lambda", type=float, default=0.10,
                         help="Vector steering strength (lambda). Default: 0.05")
     parser.add_argument("--vsv_beta", type=float, default=0.0,
                         help="Layer-specific steering multiplier (beta). Default: 0.0")

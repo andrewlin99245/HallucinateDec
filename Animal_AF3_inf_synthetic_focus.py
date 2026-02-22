@@ -5,7 +5,9 @@ Uses the same inference method as Animal_AF3_inf_composed_focus.py.
 """
 
 import argparse
+import csv
 import json
+import math
 import time
 from typing import List
 
@@ -27,6 +29,18 @@ def main(args):
     entries = load_synthetic_metadata(args.metadata_path, args.audio_dir)
     if not entries:
         raise RuntimeError("No synthetic audio entries found")
+
+    if args.focus_json:
+        with open(args.focus_json, "r", encoding="utf-8") as f:
+            focus_data = json.load(f)
+        focus_records = focus_data.get("records", [])
+        focus_records = [r for r in focus_records if "mean_overlap" in r]
+        focus_records.sort(key=lambda r: r.get("mean_overlap", float("-inf")), reverse=True)
+        top_n = max(1, math.ceil(len(focus_records) * args.top_fraction))
+        top_audio_files = {r.get("audio_file") for r in focus_records[:top_n]}
+        entries = [e for e in entries if e.get("audio_file") in top_audio_files]
+        if not entries:
+            raise RuntimeError("No entries matched top focus audio list")
 
     initialize_model()
 
@@ -124,11 +138,16 @@ if __name__ == "__main__":
                         default="/work/andrew99245/audios/sythetic/audio",
                         help="Directory containing synthetic audio files")
     parser.add_argument("--output_json", type=str,
-                        default="animal_af3_synthetic_focus.json",
+                        default="animal_af3_synthetic_focus_top50.json",
                         help="Output path for detailed JSON results")
     parser.add_argument("--output_csv", type=str,
-                        default="animal_af3_synthetic_focus.csv",
+                        default="animal_af3_synthetic_focus_top50.csv",
                         help="Output path for compact CSV results")
+    parser.add_argument("--focus_json", type=str,
+                        default="/home/andrew99245/HallucinateDec/animal_af3_synthetic_focus.json",
+                        help="Focus JSON to filter top-performing audios")
+    parser.add_argument("--top_fraction", type=float, default=0.5,
+                        help="Top fraction of audios to keep based on mean_overlap")
     parser.add_argument("--vsv_lambda", type=float, default=0.1,
                         help="Vector steering strength (lambda). Default: 0.125")
     parser.add_argument("--vsv_beta", type=float, default=0.0,

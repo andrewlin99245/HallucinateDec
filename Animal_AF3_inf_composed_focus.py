@@ -447,7 +447,7 @@ def analyze_composed_audio(audio_path: str, composed_audio: np.ndarray,
             audio_path, inference_prompt, composed_audio,
             apply_vsv=True, vsv=vsv_label, vsv_lambda=vsv_lambda, vsv_beta=vsv_beta
         )
-        attn_focus_label = {k: v for k, v in attn_focus_label.items() if  <= int(k.split("_")[1]) <= 27}
+        attn_focus_label = {k: v for k, v in attn_focus_label.items() if 14 <= int(k.split("_")[1]) <= 27}
         focus_label_cols = precompute_col_sums(attn_focus_label, audio_positions)
 
         clip_start, clip_token_len = clip_boundaries[i]
